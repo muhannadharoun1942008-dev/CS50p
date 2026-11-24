@@ -6,7 +6,7 @@ def main():
             print("invalid")
 
 def is_valid(s):
-    return start(s) and  length(s) and s.isalnum and numb(s)
+    return start(s) and  length(s) and s.isalnum() and numb(s)
 
 def start(s):
     return s[:2].isalpha()
