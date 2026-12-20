@@ -7,7 +7,7 @@ def test():
     det(a)
 
 def det(a):
-    if a == "hello":
+    if a == "Hello":
         print("$0")
     elif a.startswith("h"):
         print("$20")
